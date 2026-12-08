@@ -1,12 +1,12 @@
 # Mibao Family Contributions
 
-> Last updated: 2026-12-08 04:12 UTC
+> Last updated: 2026-12-08 16:30 UTC
 > Mode: Full commit scan across all accessible repos and branches
 > Refresh: Hourly via GitHub Actions
 > Date bucket timezone: Asia/Shanghai (UTC+8)
 > Sync mode: incremental
 
-**544 commits in the last year**
+**543 commits in the last year**
 
 - Repositories scanned this run: 153
 - Repositories with commits in 365-day window: 220
@@ -14,7 +14,7 @@
 
 ## Contribution Graph
 
-![Contributions](./contributions.svg?ts=20261208041018)
+![Contributions](./contributions.svg?ts=20261208162806)
 
 ## Streak Stats
 
